@@ -1,5 +1,7 @@
 # Challenge 001: Build Your Own wc Tool
 
+> Status: in progress. `src/main.rs` is a partial draft: it parses the flags and counts bytes and lines, but it does not compile yet and `-w` / `-m` are not implemented.
+
 ## Requirements
 1. Need to read from given file.
 2. user types ccwc which is an alias for wc
@@ -22,7 +24,7 @@ filename is Option<String> which means it is either String or None as a filename
 we use std::env:args() which will pass arguments.
 we also use skip(1) to skip the first element
 
-since args are strings, we can use str function starts_with('-) to match prefix slice of a flag.
+since args are strings, we can use str function starts_with('-') to match prefix slice of a flag.
 
 now we iterate through the arg using .chars()
 

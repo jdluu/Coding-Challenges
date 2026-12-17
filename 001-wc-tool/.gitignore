@@ -24,7 +24,4 @@
 .DS_Store
 Thumbs.db
 
-# --- Cargo.lock ---
-# For EXECUTABLES: You SHOULD commit Cargo.lock to ensure reproducible builds.
-# For LIBRARIES: You MAY ignore Cargo.lock to test against the latest semver-compatible deps.
-# Cargo.lock
+# Cargo.lock is committed for this executable crate.
