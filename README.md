@@ -2,7 +2,7 @@
 
 This repository indexes my solutions to the [Coding Challenges](https://codingchallenges.fyi/challenges/intro) series by John Crickett (also published on the [Coding Challenges Substack](https://codingchallenges.substack.com/archive?sort=new)). The goal is to build complex software systems from scratch to understand the "under the hood" mechanics of everyday tools.
 
-This repository is the **index and progress tracker** only. Each challenge that has been started lives in its own separate repository, named `cc-<number>-<slug>`. Clone only the project you are working on; the `Repo` column below links each one. Untouched challenges are rows only.
+This repository is the index and progress tracker. Each started challenge lives in its own repository, named `cc-<number>-<slug>`, linked in the `Repo` column below.
 
 ## Progress Tracker
 - **Status:** Active
